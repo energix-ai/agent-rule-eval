@@ -5,7 +5,7 @@ Companion repository for the paper:
 **Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability**
 Jianhe Li, EnergiX AI (2026)
 
-- Paper: arXiv link will be added here once the preprint is announced.
+- Paper: [arXiv:2612.27948](https://arxiv.org/abs/2612.27948)
 - Preregistrations (OSF): [Study 1](https://osf.io/am7ye) · [Study 2](https://osf.io/5grnt) · [Study 3](https://osf.io/bc5fd)
 
 ## Status
